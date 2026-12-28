@@ -1,0 +1,6 @@
+
+/* Only in the browser build: the one big download. */
+.fetching { position: fixed; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); translate: -50% 0; z-index: 9; width: min(420px, calc(100vw - 28px)); padding: 10px 14px 13px; background: var(--raise); border-radius: 10px; box-shadow: 0 8px 28px #0008; font-size: 13.5px; color: var(--soft); display: flex; justify-content: space-between; gap: 14px; overflow: hidden; }
+.fetching b { font-weight: 500; color: var(--dim); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fetching i { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--good); }
+@media (max-width: 860px) { .fetching { bottom: calc(150px + env(safe-area-inset-bottom)); } }
